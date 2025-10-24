@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A website that just stares at you. Always watching. Always aware. NothingSees." />
+    <title>NothingSees</title>
+
+    <!-- Aesthetic touch -->
+    <link rel="icon" href="data:," /> <!-- No favicon, pure minimalism -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Smooth motion performance -->
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html,
+        body {
+            height: 100%;
+            width: 100%;
+            background: #ffffff;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: system-ui, sans-serif;
+            cursor: none;
+            /* optional: makes the viewer feel "watched" */
+        }
+    </style>
+</head>
+
+<body>
+    <!-- =======================
+       NOTHING SEES
+       Two eyes, fixed yet alive
+  ========================== -->
+    <main class="eye-container" aria-label="Two eyes staring at you">
+        <div class="eye left-eye">
+            <div class="pupil"></div>
+        </div>
+        <div class="eye right-eye">
+            <div class="pupil"></div>
+        </div>
+    </main>
+
+    <!-- Subtle footer to hint the project -->
+    <footer class="footer">
+        <p>NothingSees — it never blinks.</p>
+    </footer>
+
+    <!-- Real-time movement logic -->
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,51 @@
+/* ===== NOTHING SEES : Hyper-Minimal Eyes ===== */
+
+body {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.eye-container {
+    display: flex;
+    gap: 8vw;
+    /* distance between eyes */
+    align-items: center;
+    justify-content: center;
+}
+
+.eye {
+    width: 12vw;
+    height: 12vw;
+    background: white;
+    border: 0.4vw solid black;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.pupil {
+    width: 4vw;
+    height: 4vw;
+    background: black;
+    border-radius: 50%;
+    transition: transform 0.05s linear;
+}
+
+/* Footer (quiet, almost invisible) */
+.footer {
+    position: absolute;
+    bottom: 2vh;
+    font-size: 0.8rem;
+    color: #888;
+    letter-spacing: 0.05em;
+    text-align: center;
+    width: 100%;
+    user-select: none;
+    font-family: monospace;
+}
